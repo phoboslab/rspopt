@@ -1,0 +1,8 @@
+{
+  "name": "rspopt",
+  "private": true,
+  "type": "module",
+  "scripts": {"test": "node --test test/*.test.js"},
+  "bin": {"rspopt": "rspopt.mjs"},
+  "license": "Apache-2.0"
+}
